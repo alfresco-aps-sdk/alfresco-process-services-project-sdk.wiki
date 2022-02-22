@@ -79,3 +79,13 @@ version.edition=Alfresco Process Services (powered by Activiti)
 	</properties>
 </profile>
 ```
+10. Be sure that in your `pom.xml` there is no other Maven profile active by default, if your previous version was APS 2.1.0 then change the `activation` element in order to disable it as the following:
+```xml
+...
+<profile>
+	<id>aps2.1.0</id>
+	<activation>
+		<activeByDefault>false</activeByDefault>
+	</activation>
+...
+```
