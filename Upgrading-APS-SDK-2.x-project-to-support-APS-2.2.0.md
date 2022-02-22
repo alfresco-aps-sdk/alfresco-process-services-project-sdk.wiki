@@ -1,4 +1,3 @@
-# Upgrading APS SDK 2.x project to support APS 2.2.0
 With the recent release of [APS SDK v2.0.7](https://github.com/OpenPj/alfresco-process-services-project-sdk/releases/tag/v2.0.7) we added support for APS 2.2.0 but if you don't want to migrate your extensions on a brand new project, you can add all the needed snippets in your existing project.
 
 ## Upgrade steps
