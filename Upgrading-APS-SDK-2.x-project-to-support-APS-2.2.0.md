@@ -1,4 +1,4 @@
-With the recent release of [APS SDK v2.0.7](https://github.com/OpenPj/alfresco-process-services-project-sdk/releases/tag/v2.0.7) we added support for APS 2.2.0 but if you don't want to migrate your extensions on a brand new project, you can add all the needed snippets in your existing project.
+With the recent release of [APS SDK v2.0.8](https://github.com/OpenPj/alfresco-process-services-project-sdk/releases/tag/v2.0.8) we added support for APS 2.2.0 but if you don't want to migrate your extensions on a brand new project, you can add all the needed snippets in your existing project.
 
 ## Upgrade steps
 1. Import the [Activiti App Dockerfile](https://github.com/OpenPj/alfresco-process-services-project-sdk/blob/2.x/activiti-app-overlay-docker/src/main/docker/Dockerfile-2.2.0) in this path: `activiti-app-overlay-docker/src/main/docker/Dockerfile-2.2.0`
