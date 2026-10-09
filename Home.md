@@ -55,4 +55,4 @@ Explore the detailed guides below:
 
 * **Maintainer**: Piergiorgio Lucidi (`piergiorgio@apache.org`)
 * **Contributors**: Jeff Potts, Luca Stancapiano, Bindu Wavell, Stanley Arnold
-* **Enterprise Support**: Community-led initiative with enterprise maintenance and consulting options delivered by Zia Consulting.
+* **Enterprise Support**: Community-led initiative with enterprise maintenance and consulting options delivered by TAI Solutions.
