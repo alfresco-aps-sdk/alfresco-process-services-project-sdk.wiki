@@ -17,6 +17,23 @@ The SDK standardizes developer workflows by providing embedded test runtimes, Do
 
 ---
 
+## 🌿 Project Branches & APS Version Compatibility
+
+The APS SDK repository maintains dedicated branches corresponding to each major generation of Alfresco Process Services, providing continuous support for legacy environments as well as modern enterprise deployments:
+
+| Project Branch | SDK Version | APS Generation | Supported APS Versions | Supported Java | Branch Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [**`3.x`**](https://github.com/alfresco-aps-sdk/alfresco-process-services-project-sdk/tree/3.x) *(current)* | **APS SDK 3.x** | Modern APS | **APS 24.1.0 up to APS 26.2.0** | Java 17, Java 21 | Active (Latest) |
+| [**`2.x`**](https://github.com/alfresco-aps-sdk/alfresco-process-services-project-sdk/tree/2.x) | **APS SDK 2.x** | Legacy APS 2.x | **APS 2.0.0 up to APS 2.4.5** | Java 11, Java 17 | Maintenance (Legacy) |
+| [**`master`**](https://github.com/alfresco-aps-sdk/alfresco-process-services-project-sdk/tree/master) | **APS SDK 1.x** | Legacy APS 1.x | **APS 1.9.0.5 up to APS 1.11.5** | Java 8, Java 11 | Maintenance (Legacy) |
+
+> **Working with legacy APS?**  
+> * For **APS 2.x** (APS 2.0.0 through 2.4.5), checkout the [`2.x` branch](https://github.com/alfresco-aps-sdk/alfresco-process-services-project-sdk/tree/2.x).
+> * For **APS 1.x** (APS 1.9.0.5 through 1.11.5), checkout the [`master` branch](https://github.com/alfresco-aps-sdk/alfresco-process-services-project-sdk/tree/master).
+> * For all **modern APS releases** (APS 24.1.0 up to 26.2.0+), use the [`3.x` branch](https://github.com/alfresco-aps-sdk/alfresco-process-services-project-sdk/tree/3.x) or bootstrap your project with the [Maven Archetype](Maven-Project-Archetype).
+
+---
+
 ## Wiki Documentation Index
 
 Explore the detailed guides below:
@@ -43,7 +60,7 @@ Explore the detailed guides below:
    Running embedded unit tests with H2 and orchestrating integration tests against live Docker containers.
 
 8. **[Supported APS Versions & Maven Profiles](Supported-APS-Versions-and-Maven-Profiles)**  
-   Compatibility matrix covering APS 24.x through APS 26.x, Java versions, dependency alignments, and active profile switching.
+   Comprehensive compatibility matrix covering modern APS 24.1.0 through 26.2.0, legacy APS 1.x and APS 2.x branches, dependency alignments, and active profile switching.
 
 ---
 
