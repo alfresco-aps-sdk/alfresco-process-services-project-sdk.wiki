@@ -24,22 +24,25 @@ Explore the detailed guides below:
 1. **[Getting Started & Prerequisites](Getting-Started-and-Prerequisites)**  
    System requirements (JDK, Maven, Docker), Alfresco Nexus credential setup in `settings.xml`, and license file configuration.
 
-2. **[Project Architecture & Modules](Project-Architecture-and-Modules)**  
+2. **[Maven Project Archetype](Maven-Project-Archetype)**  
+   Bootstrap a new APS SDK project from scratch using the official `aps-project-archetype`.
+
+3. **[Project Architecture & Modules](Project-Architecture-and-Modules)**  
    Detailed breakdown of the Maven submodules: `aps-extensions-jar`, `activiti-app-overlay-war`, `activiti-app-overlay-docker`, and `activiti-app-integration-tests`.
 
-3. **[Development & Extension Guide](Development-and-Extension-Guide)**  
+4. **[Development & Extension Guide](Development-and-Extension-Guide)**  
    Conventions and recipes for Java delegates, task/execution listeners, custom REST endpoints, Spring service beans, and security whitelisting.
 
-4. **[Running & Deployment](Running-and-Deployment)**  
+5. **[Running & Deployment](Running-and-Deployment)**  
    Command reference for `./run.sh` / `run.bat` and the full Maven build and deployment lifecycle.
 
-5. **[Docker & Environment Configuration](Docker-and-Environment-Configuration)**  
+6. **[Docker & Environment Configuration](Docker-and-Environment-Configuration)**  
    Container networking, port mappings, persistent volumes, remote debugging, and configuration overrides.
 
-6. **[Testing Guide](Testing-Guide)**  
+7. **[Testing Guide](Testing-Guide)**  
    Running embedded unit tests with H2 and orchestrating integration tests against live Docker containers.
 
-7. **[Supported APS Versions & Maven Profiles](Supported-APS-Versions-and-Maven-Profiles)**  
+8. **[Supported APS Versions & Maven Profiles](Supported-APS-Versions-and-Maven-Profiles)**  
    Compatibility matrix covering APS 24.x through APS 26.x, Java versions, dependency alignments, and active profile switching.
 
 ---

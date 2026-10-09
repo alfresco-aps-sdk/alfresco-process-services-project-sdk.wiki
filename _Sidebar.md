@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Getting Started & Prerequisites](Getting-Started-and-Prerequisites)
+* [Maven Project Archetype](Maven-Project-Archetype)
 * [Project Architecture & Modules](Project-Architecture-and-Modules)
 * [Development & Extension Guide](Development-and-Extension-Guide)
 * [Running & Deployment](Running-and-Deployment)
