@@ -99,3 +99,21 @@ mvn clean test
 ```
 
 If the build compiles and tests pass, your environment is ready to start development!
+
+---
+
+## 5. Next Steps: Bootstrapping a Project
+
+To generate a new APS project instantly, use the **[Maven Project Archetype](Maven-Project-Archetype)** hosted on Maven Central:
+
+```bash
+mvn archetype:generate \
+  -DarchetypeGroupId=io.github.alfresco-aps-sdk \
+  -DarchetypeArtifactId=aps-project-archetype \
+  -DarchetypeVersion=3.1.3 \
+  -DgroupId=com.example \
+  -DartifactId=my-aps-project \
+  -Dversion=1.0.0-SNAPSHOT \
+  -Dpackage=com.example.aps \
+  -DinteractiveMode=false
+```

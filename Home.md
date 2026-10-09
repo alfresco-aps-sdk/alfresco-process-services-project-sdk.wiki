@@ -25,7 +25,7 @@ Explore the detailed guides below:
    System requirements (JDK, Maven, Docker), Alfresco Nexus credential setup in `settings.xml`, and license file configuration.
 
 2. **[Maven Project Archetype](Maven-Project-Archetype)**  
-   Bootstrap a new APS SDK project from scratch using the official `aps-project-archetype`.
+   Bootstrap a new APS SDK project in seconds using the official `aps-project-archetype`, publicly available on **Maven Central** (`io.github.alfresco-aps-sdk:aps-project-archetype:3.1.3`).
 
 3. **[Project Architecture & Modules](Project-Architecture-and-Modules)**  
    Detailed breakdown of the Maven submodules: `aps-extensions-jar`, `activiti-app-overlay-war`, `activiti-app-overlay-docker`, and `activiti-app-integration-tests`.
